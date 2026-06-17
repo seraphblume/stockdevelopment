@@ -2,7 +2,7 @@
 
 *Marlene Panopticon architecture — Python rebuild of the Apps Script V12.x engine.*
 
-![Stock Development — the sd command-line interface](preview/SD Preview 1.png)
+![Stock Development — the sd command-line interface](preview/SD_Preview_1.png)
 
 A local, zero-cost **manual-trading signal engine** for Gold, WTI Crude, and the
 USD majors. It surveils 15-minute candles, computes structure, gates signals
