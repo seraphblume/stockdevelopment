@@ -2,6 +2,8 @@
 
 *Marlene Panopticon architecture — Python rebuild of the Apps Script V12.x engine.*
 
+![Stock Development — the sd command-line interface](preview/SD Preview 1.png)
+
 A local, zero-cost **manual-trading signal engine** for Gold, WTI Crude, and the
 USD majors. It surveils 15-minute candles, computes structure, gates signals
 through the FRED macro regime, and pings a single Telegram recipient on a regime
@@ -64,7 +66,7 @@ emblem; color auto-disables when output isn't a terminal (e.g. under launchd).
 Before pushing to GitHub:
 - `.env` (your real keys) is gitignored — confirm it isn't staged: `git status`.
 - `.env.example` and `settings.json` carry no secrets; `settings.json` is gitignored.
-- Set `PAYPAL_URL` at the top of `cli.py` to your own handle.
+- `PAYPAL_URL` (top of `cli.py`) is the author's donation link behind `./sd donate` — leave it as-is so users can support development.
 - Users configure their own copy with `./sd config set <KEY>` — no code edits.
 - Consider adding a `LICENSE` (MIT is a common choice for tools like this).
 
@@ -156,7 +158,7 @@ You can also run either on demand: `python engine.py --refresh-macro` /
 
 ## Setup notes
 
-`cp .env.example .env`, then add a provider key. Your FRED key and Telegram token
-are already in `.env` (carried from the old engine). `.env` is gitignored — keep
+`cp .env.example .env`, then fill in your provider key, FRED key, and Telegram
+token (or set them with `./sd config set <KEY>`). `.env` is gitignored — keep
 it that way. A signal alert repaints if evaluated mid-bar; the daemon runs ~20s
 after each close to avoid that.
