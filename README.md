@@ -68,7 +68,6 @@ Before pushing to GitHub:
 - `.env.example` and `settings.json` carry no secrets; `settings.json` is gitignored.
 - `PAYPAL_URL` (top of `cli.py`) is the author's donation link behind `./sd donate` — leave it as-is so users can support development.
 - Users configure their own copy with `./sd config set <KEY>` — no code edits.
-- Consider adding a `LICENSE` (MIT is a common choice for tools like this).
 
 ## Architecture
 
@@ -81,7 +80,10 @@ indicators.py  EMAs, ATR, swings, FVG/IFVG, Fib OTE, Breaker, M/W/V
 signals.py     Confluence rule + confidence score + ATR TP/SL
 macro.py       FRED regime engine + asset-class confluence matrix
 notify.py      Single-recipient Telegram dispatch (Marlene voice)
-engine.py      The always-on daemon + CLI
+engine.py      The signal engine core + always-on daemon (legacy flag interface)
+cli.py         Styled `sd` front-end — status, config, tune, donate, run, ...
+banner.py      ZepheniaLabs emblem (terminal banner art)
+sd             Thin launcher: `./sd <command>` -> cli.py
 demo.py        Offline verification harness
 com.zephenialabs.stockdev.plist   launchd template (keep it always-on)
 ```
@@ -162,3 +164,9 @@ You can also run either on demand: `python engine.py --refresh-macro` /
 token (or set them with `./sd config set <KEY>`). `.env` is gitignored — keep
 it that way. A signal alert repaints if evaluated mid-bar; the daemon runs ~20s
 after each close to avoid that.
+
+## License
+
+MIT — see [`LICENSE`](LICENSE). Free to use, modify, and distribute; the only
+condition is keeping the copyright notice. It ships **as-is, without warranty** —
+it's a signal tool, not financial advice; you place your own trades.
