@@ -1,0 +1,17 @@
+# secrets & local config
+.env
+settings.json
+
+# runtime data (candle DB, logs)
+data/
+
+# python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# os / editor
+.DS_Store
+.idea/
+.vscode/
