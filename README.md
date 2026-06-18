@@ -1,5 +1,9 @@
 # Stock Development — Quant Engine (Python)
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-6f5ba6?style=flat-square)](LICENSE)
+![Python](https://img.shields.io/badge/Python-3.11+-6f5ba6?style=flat-square)
+![Signals](https://img.shields.io/badge/signals-not%20financial%20advice-6f5ba6?style=flat-square)
+
 *Marlene Panopticon architecture — Python rebuild of the Apps Script V12.x engine.*
 
 ![Stock Development — the sd command-line interface](preview/SD_Preview_1.png)
