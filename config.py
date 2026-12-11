@@ -1,6 +1,5 @@
 """
 Stock Development - Quant Engine (Python rebuild)
-Marlene Panopticon architecture
 
 Configuration: asset registry, indicator parameters, and credentials.
 Credentials load from a local .env file (never commit it). See .env.example.

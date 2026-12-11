@@ -116,7 +116,7 @@ def render_help():
     print(banner.render(COLOR))
     print()
     print(paint("  ZepheniaLabs \u00b7 Stock Development", TITLE))
-    print(paint("  Marlene Panopticon \u2014 manual-trading signal engine", DIM))
+    print(paint("  Manual-trading signal engine", DIM))
     print()
     print(paint("USAGE", HEAD))
     print(f"  {paint('sd', '1')} <command> [options]\n")

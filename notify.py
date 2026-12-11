@@ -1,5 +1,5 @@
 """
-Telegram dispatch - single recipient (Blume), Marlene Panopticon voice.
+Telegram dispatch - single recipient (Blume).
 The old engine's channel routing and admin broadcast list are gone.
 
 build_* return the message text (testable without a network call); the
@@ -43,13 +43,13 @@ def build_alert(asset_label, signal, levels, time_str):
         f"\U0001F3AF TP3 {levels['tp3']}  (2.0x ATR)\n"
         f"\U0001F6D1 SL  {levels['sl']}  (1.0x ATR)\n\n"
         f"{time_str}\n"
-        f"<i>Target locked by Marlene Panopticon</i>"
+        f"<i>Target locked by Stock Development</i>"
     )
 
 
 def build_ping(provider_name, regime):
     return (
-        "\U0001F441 <b>Marlene Panopticon - Status</b>\n"
+        "\U0001F441 <b>Stock Development - Status</b>\n"
         "Engine: <b>ONLINE (Stock Development, Python)</b>\n"
         f"Feed: <b>{provider_name}</b>\n"
         f"Macro regime: <b>{regime or 'syncing'}</b>\n"
@@ -66,4 +66,4 @@ def ping(provider_name, regime):
 
 
 def error(text):
-    return _send(f"\u26a0 <b>Marlene Panopticon - Alert</b>\n{text}")
+    return _send(f"\u26a0 <b>Stock Development - Alert</b>\n{text}")
