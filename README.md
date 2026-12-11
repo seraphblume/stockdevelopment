@@ -4,7 +4,7 @@
 ![Python](https://img.shields.io/badge/Python-3.11+-6f5ba6?style=flat-square)
 ![Signals](https://img.shields.io/badge/signals-not%20financial%20advice-6f5ba6?style=flat-square)
 
-*Marlene Panopticon architecture — Python rebuild of the Apps Script V12.x engine.*
+*Python rebuild of the Apps Script V12.x engine.*
 
 ![Stock Development — the sd command-line interface](preview/SD_Preview_1.png)
 
@@ -83,7 +83,7 @@ sessions.py    FX session detection + market-open guard
 indicators.py  EMAs, ATR, swings, FVG/IFVG, Fib OTE, Breaker, M/W/V
 signals.py     Confluence rule + confidence score + ATR TP/SL
 macro.py       FRED regime engine + asset-class confluence matrix
-notify.py      Single-recipient Telegram dispatch (Marlene voice)
+notify.py      Single-recipient Telegram dispatch
 engine.py      The signal engine core + always-on daemon (legacy flag interface)
 cli.py         Styled `sd` front-end — status, config, tune, donate, run, ...
 banner.py      ZepheniaLabs emblem (terminal banner art)
